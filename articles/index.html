@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-surface="glass">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E5%BD%B1%3C/text%3E%3C/svg%3E"
+    />
+    <meta name="theme-color" content="#faf9f6" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0b0b0d" media="(prefers-color-scheme: dark)" />
+    <meta name="author" content="Shounak Sobahani" />
+
+    <script>
+      // Old links used the hash router (/#/work). Send them to the real URL
+      // once, before React boots, so shared links and any stale index keep working.
+      (function () {
+        var h = window.location.hash;
+        if (h.indexOf("#/") === 0) {
+          var target = h.slice(1) || "/";
+          window.location.replace(target);
+        }
+      })();
+    </script>
+
+    <!--seo:start-->
+    <title>Articles · Engineering Notes on Simulation, XR and Tooling · Shounak Sobahani</title>
+    <meta name="description" content="Long-form write-ups on building medical simulation platforms, Windows MR passthrough, on-device LLM grading, Unity editor tooling and one-click Android release pipelines." />
+    <link rel="canonical" href="https://shounak00.com/articles" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Shounak Sobahani" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:url" content="https://shounak00.com/articles" />
+    <meta property="og:title" content="Articles · Engineering Notes on Simulation, XR and Tooling · Shounak Sobahani" />
+    <meta property="og:description" content="Long-form write-ups on building medical simulation platforms, Windows MR passthrough, on-device LLM grading, Unity editor tooling and one-click Android release pipelines." />
+    <meta property="og:image" content="https://shounak00.com/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Shounak Sobahani, Engineering Lead and Solutions Architect" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Articles · Engineering Notes on Simulation, XR and Tooling · Shounak Sobahani" />
+    <meta name="twitter:description" content="Long-form write-ups on building medical simulation platforms, Windows MR passthrough, on-device LLM grading, Unity editor tooling and one-click Android release pipelines." />
+    <meta name="twitter:image" content="https://shounak00.com/og.jpg" />
+    <!--seo:end-->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Geist+Mono:wght@300..600&display=swap"
+      rel="stylesheet"
+    />
+    <!--ld:start--><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://shounak00.com/#person","name":"Shounak Sobahani","alternateName":"Md. Asafuddaula Sobahani Shounak","jobTitle":"Engineering Lead & Solutions Architect","description":"Engineering Lead and Solutions Architect with 5+ years designing and delivering systems end-to-end: enterprise medical simulation, VR digital twins, browser-based 3D and WebAR, analytics middleware and SaaS platforms, and 15+ shipped titles with 7.5M+ combined downloads on Google Play. I work...","email":"mailto:shounak00@gmail.com","url":"https://shounak00.com/","image":"https://shounak00.com/og.jpg","sameAs":["https://www.linkedin.com/in/shounak00","https://github.com/shounak00"],"address":{"@type":"PostalAddress","addressLocality":"Dhaka","addressCountry":"BD"},"knowsAbout":["Medical simulation","Solution architecture","Virtual reality training","Digital twins","Unity engine","WebGL and browser-based 3D","WebAR","SaaS platform engineering","Game development"]},{"@type":"WebSite","@id":"https://shounak00.com/#website","url":"https://shounak00.com/","name":"Shounak Sobahani · Portfolio","inLanguage":"en","publisher":{"@id":"https://shounak00.com/#person"}},{"@type":"Blog","@id":"https://shounak00.com/articles#webpage","url":"https://shounak00.com/articles","name":"Articles · Engineering Notes on Simulation, XR and Tooling · Shounak Sobahani","description":"Long-form write-ups on building medical simulation platforms, Windows MR passthrough, on-device LLM grading, Unity editor tooling and one-click Android release pipelines.","inLanguage":"en","isPartOf":{"@id":"https://shounak00.com/#website"},"about":{"@id":"https://shounak00.com/#person"},"breadcrumb":{"@id":"https://shounak00.com/articles#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://shounak00.com/articles#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://shounak00.com/"},{"@type":"ListItem","position":2,"name":"Articles","item":"https://shounak00.com/articles"}]}]}</script><!--ld:end-->
+    <script type="module" crossorigin src="/assets/index-z4g4Ig5h.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/three-BuXs_IPy.js">
+    <link rel="modulepreload" crossorigin href="/assets/r3f-DKR-R9cZ.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-D6rfExt0.css">
+  </head>
+  <body>
+    <div id="root"><!--fallback:start--><div id="prerender" style="padding:8rem 1.5rem 4rem;max-width:62rem;margin:0 auto;font-family:system-ui,sans-serif">
+      <h1 style="font-size:2.5rem;line-height:1.1;margin:0 0 1rem">Articles · Engineering Notes on Simulation, XR and Tooling</h1>
+      <p style="font-size:1.05rem;line-height:1.6;max-width:42rem">Long-form write-ups on building medical simulation platforms, Windows MR passthrough, on-device LLM grading, Unity editor tooling and one-click Android release pipelines.</p>
+      <nav aria-label="Main"><ul><li><a href="/">Home</a></li><li><a href="/work">Work</a></li><li><a href="/reels">Reels</a></li><li><a href="/articles">Articles</a></li><li><a href="/resume">Résumé</a></li><li><a href="/services">Services</a></li><li><a href="/contact">Contact</a></li></ul></nav>
+      <ul><li><a href="/articles/medical-simulation-no-code-authoring">How We Built a Medical Simulation Platform Clinicians Can Author Without Writing Code</a></li><li><a href="/articles/auto-documentation-tool-custom-ai-models">Auto Documentation Tool: Custom AI Models &amp; Recursive Docs</a></li><li><a href="/articles/welcome-what-i-build-and-why">Welcome: What I Build and Why</a></li><li><a href="/articles/fixing-windows-mr-passthrough-hands">Fixing Windows Mixed Reality's Missing-Hands Bug With a Custom Passthrough Shader</a></li><li><a href="/articles/material-tool-fast-authoring">Building an In-Editor Material Authoring Tool for Faster Art Iteration</a></li><li><a href="/articles/android-build-tool-one-click-release">Automating the Android Build &amp; Release Pipeline</a></li><li><a href="/articles/optimization-checklist-tool">An Automated Optimization Checklist: Catching Performance Regressions Before Release</a></li><li><a href="/articles/ui-ai-editor-tool">UI AI: Teaching an Editor Tool to Lay Out UI From a Prompt</a></li><li><a href="/articles/usage-finder-dead-reference-tracer">Usage Finder: Hunting Down Unused Assets Before They Bloat the Build</a></li></ul>
+    </div><!--fallback:end--></div>
+  </body>
+</html>
