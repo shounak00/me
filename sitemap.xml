@@ -79,24 +79,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://shounak00.com/articles/medical-simulation-no-code-authoring/</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://shounak00.com/articles/auto-documentation-tool-custom-ai-models/</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://shounak00.com/articles/welcome-what-i-build-and-why/</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://shounak00.com/articles/fixing-windows-mr-passthrough-hands/</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>yearly</changefreq>
@@ -128,6 +110,24 @@
   </url>
   <url>
     <loc>https://shounak00.com/articles/usage-finder-dead-reference-tracer/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://shounak00.com/articles/auto-documentation-tool-custom-ai-models/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://shounak00.com/articles/welcome-what-i-build-and-why/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://shounak00.com/articles/medical-simulation-no-code-authoring/</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
