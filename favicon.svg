@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6 6 108 108">
+  <style>
+    .a { fill: #b91c1c } .b { fill: #18181b }
+    @media (prefers-color-scheme: dark) { .a { fill: #e11d48 } .b { fill: #f8fafc } }
+  </style>
+  <defs>
+    <clipPath id="ss-diamond"><polygon points="60,6 114,60 60,114 6,60"/></clipPath>
+    <mask id="ss-part" maskUnits="userSpaceOnUse" x="0" y="0" width="120" height="120">
+      <rect x="0" y="0" width="120" height="120" fill="#fff"/>
+      <path d="M 60 6 A 27 27 0 0 0 60 60 A 27 27 0 0 1 60 114" fill="none" stroke="#000" stroke-width="8"/>
+    </mask>
+  </defs>
+  <g mask="url(#ss-part)">
+    <g clip-path="url(#ss-diamond)">
+      <polygon class="a" points="60,6 114,60 60,114 6,60"/>
+      <path class="b" d="M 60 6 A 27 27 0 0 0 60 60 A 27 27 0 0 1 60 114 L -10 114 L -10 6 Z"/>
+    </g>
+  </g>
+</svg>
